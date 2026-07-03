@@ -1,0 +1,1214 @@
+@import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Cairo:wght@200..1000&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap');
+
+
+body {
+    font-family: cairo;
+    background-color: #F5F7FB;
+    overflow-x: hidden !important;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+.header {
+    background-color: white;
+    box-shadow: 3px 3px 3px #cccccc59;
+    border-bottom: 1px solid #d9dbdf;
+
+}
+
+.logo {
+    width: 250px;
+    text-align: center;
+    border-left: 1px solid #ccc;
+}
+
+.logo a {
+    font-size: 20px;
+    color: black;
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+.sidebar {
+    width: 250px;
+    background-color: #1E3A5F;
+    height: 100vh;
+    position: fixed;
+    overflow: hidden;
+    transition: 0.3s;
+    overflow-y: scroll;
+    top: 48.41px;
+}
+
+.content {
+    /* background-color: burlywood; */
+
+    height: 100vh;
+    margin-right: 250px;
+    margin-top: 48.41px;
+    transition: 0.3s;
+    padding-right: 20px;
+    padding-left: 20px;
+    padding-bottom: 80px !important;
+
+}
+
+
+
+@media (max-width: 767px) {
+    .sidebar {
+        width: 250px;
+        right: -250px;
+        z-index: 9999;
+    }
+
+    .content {
+        margin-right: 0;
+        
+    }
+}
+
+
+@media (max-width: 768px) {
+    .inner-content {
+        padding-bottom: 35px !important;
+    }
+}
+
+.avatar img {
+    width: 40px;
+    border-radius: 50%;
+    border: 1px solid #ccc;
+}
+
+.icons i,
+.active-users,
+#sidebar-toggle {
+    font-size: 20px;
+    color: rgb(59, 59, 59);
+}
+
+.profile {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+}
+
+.profile img {
+    border-radius: 50%;
+    border: 1px solid #ccc;
+    padding: 2px;
+}
+
+.profile h3 {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.ul-sidebar {
+    margin-left: 10px;
+    padding-right: 10px;
+    margin-top: 25px;
+}
+
+.ul-sidebar li {
+    cursor: pointer;
+    /* padding: 5px; */
+    border-radius: 5px;
+    list-style: none;
+    padding: 6px 10px;
+    display: flex;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.ul-sidebar li i {
+    margin-right: 10px;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.active {
+    background-color: #2563EB;
+}
+
+.ul-sidebar li:hover {
+    cursor: pointer;
+    background-color: rgb(105, 105, 105);
+    padding: 5px;
+    border-radius: 5px;
+    transform: scale(1.2);
+
+}
+
+.ul-sidebar li a,
+.ul-sidebar li i {
+    color: white;
+    /*   transform: scale(1.2); */
+    /* تكبير الأيقونة عند hover */
+    /*  color: #F59E0B; */
+    /* لون الأيقونة عند hover */
+}
+
+
+/* تخصيص عرض شريط التمرير */
+#sidebar::-webkit-scrollbar {
+    width: 9px;
+}
+
+/* تخصيص المسار الخلفية */
+#sidebar::-webkit-scrollbar-track {
+    background: #7a7979;
+    border-radius: 10px;
+}
+
+/* تخصيص الجزء المتحرك */
+#sidebar::-webkit-scrollbar-thumb {
+    background: #d1d1d2;
+    border-radius: 10px;
+}
+
+/* تخصيص الزر عند التمرير فوقه */
+#sidebar::-webkit-scrollbar-thumb:hover {
+    background: #040504;
+}
+
+.stat1 {
+    /*  background-image: linear-gradient(-225deg, #fee5f7 0%, #ef5ac5 100%) */
+    background-color: #27e1cb;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 7px 15px rgba(0, 0, 0, 0.17);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.icon-circle {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 25px;
+}
+
+.applicants {
+    background: #2CB5A5;
+}
+
+.stat2 {
+    /*  background-image: linear-gradient(-225deg, #fbffaa 0%, #adb439 100%) */
+    background-color: #3575ff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 7px 15px rgba(0, 0, 0, 0.17);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.jobs {
+    background: #4062b7;
+}
+
+.stat3 {
+    /* background-image: linear-gradient(-225deg, #9be1fb 0%, #26a9d9 100%) */
+    background-color: #786fde;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 7px 15px rgba(0, 0, 0, 0.17);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.companies {
+    background: #564eab;
+}
+
+.stat4 {
+    /* background-image: linear-gradient(-225deg, #c1fdcf 0%, #1ab844 100%) */
+    background-color: #ffbc86;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 7px 15px rgba(0, 0, 0, 0.17);
+    border-bottom: 1px solid #E5E7EB;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.closed {
+    background: #F4A261;
+}
+
+.stat1 h3,
+.stat2 h3,
+.stat3 h3,
+.stat4 h3 {
+    color: white;
+    font-family: almarai;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.stat1 h4,
+.stat2 h4,
+.stat3 h4,
+.stat4 h4 {
+    color: white;
+    font-family: almarai;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+#chart1,
+#chart {
+    height: 400px;
+    flex: 1;
+    width: 100% !important;
+    max-width: 100%;
+
+}
+
+
+
+.chart-box {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    display: flex !important;
+        justify-content: center !important;
+        width: 100% !important;
+}
+
+.apexcharts-canvas {
+    margin: 0 auto;
+}
+
+
+
+/* كارد بدون فراغات */
+.chart-card {
+    padding: 10px;
+    height: 100%;
+}
+
+.chart-card p {
+    margin-bottom: 5px;
+}
+
+/* موبايل */
+@media (max-width: 768px) {
+    .chart-box {
+       
+        height: 250px;
+        display: flex !important;
+        justify-content: center !important;
+        width: 100% !important;
+    }
+
+    .chart-card {
+        padding: 5px;
+    }
+
+    .chart-card p {
+        font-size: 14px;
+        margin-bottom: 3px;
+    }
+}
+
+
+
+
+
+/* ======================================== */
+/* تحسينات خاصة بشاشات الجوال فقط */
+/* ======================================== */
+
+@media (max-width: 768px) {
+
+    /* 1. تكبير المسافة بين الرسم البياني الأول والثاني */
+    .row.mt-5>.col-12:first-child {
+        margin-bottom: 2.5rem !important;
+    }
+
+    /* 2. جعل كارد الرسم مثل الكارد البرتقالي تماماً */
+    .chart-card {
+        background: white;
+        border-radius: 10px !important;
+        padding: 20px !important;
+        margin-bottom: 0;
+        box-shadow: 0 7px 15px rgba(0, 0, 0, 0.17) !important;
+        border: none !important;
+        width: 100% !important;
+        align-content: center !important;
+        justify-content: center !important;
+    }
+
+    /* 3. جعل حاوية الرسم تأخذ العرض الكامل */
+    .chart-box {
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        height: auto !important;
+        min-height: 280px;
+        overflow-x: hidden !important;
+        display: flex !important;
+        justify-content: center !important;
+        width: 100% !important;
+    }
+
+    /* 4. جعل الرسم البياني يعرض بالكامل داخل الكارد */
+    #chart,
+    #chart1 {
+        height: 280px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        display: block !important;
+    }
+
+    /* 5. تحسين عنوان الرسم البياني */
+    .chart-card p {
+        font-size: 16px !important;
+        font-weight: 600;
+        margin-bottom: 15px !important;
+        margin-top: 0 !important;
+        color: #1E3A5F;
+        text-align: center;
+        position: relative;
+        padding-bottom: 8px;
+    }
+
+    /* إضافة خط تحت العنوان للزينة */
+    .chart-card p::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        right: 50%;
+        transform: translateX(50%);
+        width: 60px;
+        height: 3px;
+        background: linear-gradient(90deg, #2563EB, #1E3A5F);
+        border-radius: 3px;
+    }
+
+    /* 6. خلفية خفيفة للرسم نفسه */
+    #chart,
+    #chart1 {
+        background: #f8fafc;
+        border-radius: 8px;
+        padding: 8px;
+    }
+
+    /* 7. إصلاح أي مشكلة في الحاوية */
+    .row.mt-5 .col-12.col-md-6 {
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+    }
+
+    /* 8. تحسين الخطوط والأرقام داخل الرسم */
+    .apexcharts-text,
+    .apexcharts-legend-text {
+        font-size: 10px !important;
+    }
+
+    .apexcharts-tooltip {
+        font-size: 12px !important;
+    }
+
+    /* 9. جعل الرسم يتوسط بشكل أفضل */
+    .d-flex.justify-content-center.align-items-center {
+        width: 100% !important;
+    }
+}
+
+/* تحسينات للشاشات الصغيرة جداً (أقل من 480px) */
+@media (max-width: 480px) {
+    .row.mt-5>.col-12:first-child {
+        margin-bottom: 2rem !important;
+    }
+
+    .chart-box {
+        min-height: 240px;
+        display: flex !important;
+        justify-content: center !important;
+        width: 100% !important;
+    }
+
+    #chart,
+    #chart1 {
+        height: 240px !important;
+    }
+
+    .chart-card {
+        padding: 15px !important;
+    }
+
+    .chart-card p {
+        font-size: 14px !important;
+    }
+
+    .apexcharts-text,
+    .apexcharts-legend-text {
+        font-size: 9px !important;
+    }
+}
+
+/* تحسينات للشاشات المتوسطة (تابلت) - نضمن عدم التأثير على الشاشات الكبيرة */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .row.mt-5>.col-12:first-child {
+        margin-bottom: 0 !important;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.alert-success {
+    font-family: tajawal;
+    font-weight: 700;
+    font-size: 20px;
+    color: white;
+    background-color: #1E3A5F;
+}
+
+.item-side-menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #eee;
+    border-radius: 5px;
+    padding: 10px;
+    border-bottom: 1px solid rgb(255, 108, 174);
+}
+
+.avatar-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+
+.avatar-info img {
+    width: 50px;
+    border-radius: 50%;
+    border: 1px solid #eee;
+}
+
+.avatar-info h4 {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.contact-info {
+    display: flex;
+    gap: 15px;
+}
+
+.contact-info i {
+    font-size: 25px;
+    transition: 0.3s;
+}
+
+.contact-info i:hover {
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+.whatsapp-icon {
+    color: #25D366;
+}
+
+.messenger-icon {
+    color: #00B2FF;
+}
+
+.grow-user {
+    position: absolute;
+    top: 0;
+}
+
+
+#loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100vw;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999999;
+}
+
+
+/* تأكد من إضافة هذه السطور أو تعديل الموجود */
+.comment-container,
+.bell-container,
+.messages-container {
+    position: relative;
+    /* هذا هو مفتاح الحل */
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* القوائم المنسدلة للأيقونات */
+
+.messages-container {
+    cursor: pointer;
+}
+
+
+/* تنسيق موحد للقوائم الثلاث */
+.comment-area,
+.bell-area,
+.messages-area {
+    background-color: white;
+    width: 320px;
+    top: 45px;
+    /* المسافة من الأعلى لتظهر أسفل الأيقونة */
+    left: 0;
+    /* تبدأ من يسار الأيقونة */
+    right: auto;
+    /* إلغاء أي محاذاة يمين قديمة */
+    padding: 0;
+    /* لضمان التصاق الهيدر الأزرق بالحواف */
+    border-radius: 8px;
+    border-bottom: 3px solid #ff86cb;
+    display: none;
+    position: absolute !important;
+    z-index: 1000;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    overflow: visible;
+    /* لضمان عدم خروج الهيدر عن زوايا المنيو */
+}
+
+
+.messages-area li {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+}
+
+.messages-area li:hover {
+    background-color: #eee;
+}
+
+/* رقم الرسائل (الأخضر) */
+.messages-container::after {
+    position: absolute;
+    content: "3";
+    background-color: #28a745;
+    /* green */
+    width: 16px;
+    /* كبرت الحجم قليلاً ليكون واضحاً */
+    height: 16px;
+    border-radius: 50%;
+    color: white;
+    font-size: 10px;
+    top: -8px;
+    /* مكان ثابت فوق الأيقونة */
+    right: -8px;
+    /* مكان ثابت على يمين الأيقونة */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+}
+
+.bell-container {
+    cursor: pointer;
+}
+
+
+
+.bell-area li {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+}
+
+.bell-area li:hover {
+    background-color: #eee;
+}
+
+/* رقم الإشعارات (الأحمر) */
+.bell-container::after {
+    position: absolute;
+    content: "5";
+    background-color: #dc3545;
+    /* red */
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    color: white;
+    font-size: 10px;
+    top: -8px;
+    right: -8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+}
+
+.comment-container {
+    cursor: pointer;
+}
+
+
+
+.comment-area li {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+}
+
+.comment-area li:hover {
+    background-color: #eee;
+}
+
+
+/* رقم التعليقات (الأزرق) */
+.comment-container::after {
+    position: absolute;
+    content: "15";
+    background-color: #007bff;
+    /* blue */
+    width: 18px;
+    /* عرض أكبر قليلاً لأن الرقم 15 يتكون من خانتين */
+    height: 18px;
+    border-radius: 50%;
+    color: white;
+    font-size: 9px;
+    top: -8px;
+    right: -10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+}
+
+
+.comment-area,
+.bell-area,
+.messages-area {
+    display: none;
+}
+
+.show-menu {
+    display: block;
+}
+
+
+/* تنسيق رأس القائمة لضمان ظهور السهم */
+.messages-header {
+    background-color: #1E3A5F;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    /* ضروري لعمل السهم */
+    border-radius: 5px 5px 0 0;
+}
+
+/* رسم السهم وتحديده فوق الأيقونة */
+.messages-header::after {
+    content: "";
+    position: absolute;
+    top: -27px;
+    /* لرفعه فوق القائمة تماماً */
+    left: 1px;
+    /* محاذاة دقيقة فوق الأيقونة */
+    border: 15px solid;
+    border-color: transparent transparent #1E3A5F transparent;
+    display: block !important;
+    visibility: visible !important;
+    z-index: 1100;
+}
+
+/* 3. إصلاح أرقام الإشعارات (البادج) لتكون ثابتة فوق كل أيقونة */
+.comment-container::after,
+.bell-container::after,
+.messages-container::after {
+    position: absolute !important;
+    top: -5px !important;
+    right: -5px !important;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* إخفاء الأعمدة على الموبايل */
+/* @media (max-width: 768px) {
+
+  table th:nth-child(3),
+  table td:nth-child(3),
+  table th:nth-child(4),
+  table td:nth-child(4),
+  table th:nth-child(5),
+  table td:nth-child(5),
+  table th:nth-child(6),
+  table td:nth-child(6) {
+    display: none;
+  }
+
+  .mobile-only {
+    display: table-cell !important;
+  }
+} */
+
+/* تحسين شكل التفاصيل */
+details summary {
+    cursor: pointer;
+    list-style: none;
+}
+
+details[open] summary {
+    margin-bottom: 8px;
+}
+
+.details-content {
+    background: #f8f9fa;
+    padding: 10px;
+    border-radius: 6px;
+    text-align: right;
+}
+
+
+
+
+
+
+
+
+/* .messages-header {
+    background-color: #00aa71;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    border-radius: 5px;
+} */
+
+.messages-header h3 {
+    color: white;
+    font-size: 23px;
+}
+
+
+
+@media (max-width: 768px) {
+
+    .comment-area,
+    .bell-area,
+    .messages-area {
+        position: fixed !important;
+        top: 60px !important;
+        /* أسفل الهيدر */
+        left: 50% !important;
+        right: auto !important;
+        transform: translateX(-50%);
+        /* توسيط كامل في الشاشة */
+        width: 90% !important;
+        /* تأخذ عرض الشاشة مع ترك حواف */
+        max-width: 350px;
+        height: auto;
+        max-height: 80vh;
+        /* لا تتجاوز طول الشاشة */
+    }
+
+    /* إخفاء السهم في الجوال */
+    .messages-header::after {
+        display: none;
+    }
+
+    /* تعديل عناصر القائمة */
+    .comment-area li,
+    .bell-area li,
+    .messages-area li {
+        padding: 0.3rem 0.5rem;
+    }
+
+    /* عنوان القائمة */
+    .messages-header {
+        font-size: 0.85rem;
+        padding: 0.3rem 0.5rem;
+        border-bottom: 1px solid #ddd;
+    }
+
+    /* الرابط لعرض الكل */
+    .comment-area a,
+    .bell-area a,
+    .messages-area a {
+        font-size: 0.8rem;
+        display: block;
+        padding: 0.3rem 0.5rem;
+    }
+}
+
+
+.item-menu-left {
+    align-items: center;
+}
+
+.item-menu-left img {
+    width: 50px;
+    border-radius: 50%;
+    border: 1px solid #ccc;
+}
+
+.item-menu-left h4 {
+    font-size: 19px;
+}
+
+.unread i {
+    color: #00aa71;
+}
+
+
+
+.card1 {
+    border: none;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card1:hover {
+    transform: translateY(-8px);
+}
+
+.card1 img {
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+
+.search-box h5 {
+    font-weight: 600;
+    color: #2D3748;
+}
+
+.input-group input {
+    border-radius: 10px 0 0 10px;
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+.input-group-text {
+    background-color: #2563EB;
+    color: white;
+    border-radius: 0 10px 10px 0;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.input-group-text:hover {
+    background-color: #1E40AF;
+}
+
+input:focus {
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+    border-color: #2563EB;
+}
+
+
+
+@media (max-width: 767px) {
+    .filters-search-wrapper {
+        display: flex;
+        flex-direction: column-reverse;
+        /* الأزرار فوق البحث */
+    }
+
+    .filters-search-wrapper .search-box {
+        margin-top: 10px;
+        /* مسافة بين الأزرار وصندوق البحث */
+    }
+}
+
+
+.table-responsive-custom {
+    width: 100%;
+
+    -webkit-overflow-scrolling: touch;
+    /* تمرير سلس على الجوال */
+}
+
+.table-responsive-custom table {
+    /* min-width: 600px; */
+    /* على حسب عدد الأعمدة */
+}
+
+/* @media (max-width: 768px) {
+  #content table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  #content table th,
+  #content table td {
+    display: table-cell !important;
+    padding: 8px 12px;
+  }
+} */
+
+
+
+
+
+@media (max-width: 576px) {
+
+    /* استهداف حاوية الأزرار */
+    .dt-buttons {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        /* منع الأزرار من النزول لسطر جديد */
+        justify-content: space-between;
+        /*   gap: 2px !important;  */
+        /* تقليل المسافة بين الأزرار */
+        padding-bottom: 15px;
+    }
+
+    /* استهداف الأزرار نفسها */
+    .dt-buttons .btn {
+        padding: 5px 2px !important;
+        /* تقليل المسافة الداخلية */
+        font-size: 15px !important;
+        /* تصغير الخط ليتناسب مع العرض */
+        flex: 1;
+        /* جعل الأزرار تتوزع بالتساوي */
+        white-space: nowrap;
+        /* منع انكسار النص داخل الزر */
+    }
+}
+
+
+
+/* استهداف أسفل الجدول في شاشات الجوال */
+@media (max-width: 768px) {
+
+    /* إضافة مسافة أسفل جملة "عرض 1 إلى 10..." */
+    .dt-info {
+        margin-bottom: 15px !important;
+        display: block !important;
+        text-align: center !important;
+        /* اختياري: لتوسيط النص في الجوال */
+    }
+
+    /* لضمان توسيط أزرار الترقيم ومنع التصاقها */
+    .dt-paging {
+        display: flex !important;
+        justify-content: center !important;
+        margin-top: 10px !important;
+    }
+}
+
+
+
+@media (max-width: 768px) {
+
+    /* مسافة بين مربع البحث ورأس الجدول */
+    .dt-search {
+        margin-bottom: 20px !important;
+    }
+
+    /* مسافة بين أزرار التصدير ومربع البحث */
+    .dt-buttons {
+        margin-bottom: 15px !important;
+    }
+}
+
+
+
+/* استهداف الكارد الذي يحتوي على جدول بداخله فقط */
+.card:has(table),
+.card:has(.dataTables_wrapper) {
+    padding-bottom: 25px !important;
+    /* مسافة داخلية أسفل الكارد */
+    margin-bottom: 30px !important;
+    /* مسافة خارجية تفصل الكارد عن بقية العناصر */
+    overflow: hidden;
+    /* لضمان عدم خروج محتوى الجدول عن حدود الكارد المنحنية */
+}
+
+/* تحسين المسافة الخاصة بـ DataTables (أزرار 1, 2, 3) داخل الكارد */
+.card .dataTables_wrapper .dataTables_paginate {
+    margin-bottom: 15px !important;
+    margin-top: 15px !important;
+}
+
+/* في الشاشات الصغيرة (الجوال) نزيد المسافة قليلاً لراحة العين */
+@media (max-width: 768px) {
+    .card:has(table) {
+        padding-bottom: 40px !important;
+    }
+}
+
+
+
+
+#example td:last-child {
+    white-space: nowrap;
+}
+
+#example td:last-child .btn {
+    padding: 4px 6px;
+    font-size: 12px;
+}
+
+
+.card:last-child {
+    margin-bottom: 20px;
+}
+
+
+
+/* الحل النهائي لتوسيط الرسوم البيانية في كافة الشاشات */
+
+/* 1. ضبط الحاوية الأساسية */
+
+.chart-box {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: 100% !important;
+    margin: 0 auto !important;
+    overflow: hidden !important;
+    height: auto !important;
+    min-height: 300px;
+    
+}
+
+/* 2. ضبط محرك الرسم البياني نفسه */
+.apexcharts-canvas {
+    margin: 0 auto !important;
+    display: block !important;
+}
+
+/* 3. تصحيح أخطاء الموبايل في الكود السابق */
+@media (max-width: 768px) {
+    .chart-box {
+        /* إلغاء القيم التي كانت تسبب المشكلة */
+        width: 100% !important; 
+        margin-right: 0 !important;
+        margin-left: 0 !important;
+        min-height: 250px;
+    }
+
+    #chart, #chart1 {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    /* لضمان توسيط الكارد ومحتوياته */
+    .chart-card {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        text-align: center !important;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* تنسيقات خاصة لجدول الصلاحيات في شاشات الجوال */
+@media (max-width: 576px) {
+    /* تقليل Padding الخاص بالكارد والحاوية */
+    .card.shadow-sm.p-4 {
+        padding: 10px !important;
+    }
+
+    /* ضبط الجدول ليأخذ العرض الكامل ومنع التمرير */
+    .table-responsive-custom {
+        overflow-x: hidden !important; /* إلغاء التمرير الأفقي */
+    }
+
+    .table {
+        width: 100% !important;
+        margin-bottom: 0;
+    }
+
+    /* تصغير حجم الخط للعناوين والخلايا */
+    .table thead th {
+        font-size: 11px !important;
+        padding: 8px 2px !important;
+        white-space: nowrap; /* منع انكسار النص في العناوين */
+    }
+
+    .table tbody td {
+        font-size: 11px !important;
+        padding: 8px 2px !important;
+        vertical-align: middle;
+    }
+
+    /* تصغير حجم مربعات الاختيار لتوفير مساحة */
+    .table input[type="checkbox"] {
+        width: 14px;
+        height: 14px;
+        cursor: pointer;
+    }
+
+    /* ضبط عرض عمود "الدور" ليكون أصغر قليلاً */
+    .table td:first-child, 
+    .table th:first-child {
+        text-align: right;
+        padding-right: 5px !important;
+        min-width: 70px;
+    }
+}
